@@ -513,3 +513,11 @@ window.CONTENT = {
     ["Was, wenn mein Problem einen Arzt braucht?", "Bei Verdacht auf eine ernsthafte Erkrankung oder wenn eine Abklärung außerhalb der Fachkompetenz nötig ist, werden Sie zur weiteren ärztlichen Untersuchung überwiesen."],
     ["Wo finde ich Sie?", "Rruga Zekë Berdynaj, Dorf Novosellë, Peja. Standort Prishtina (Pejton): Adresse und Zeiten werden noch bestätigt."] ] };
 })(window.CONTENT);
+
+/* Zusatztexte für die Unterseite /neu/ (nur Bedienelemente, keine neuen Fakten) */
+(function () {
+  var C = window.CONTENT;
+  C.sq.extra.neu = { photos: "Foto nga praktika", photosH: "Hidhni një sy" };
+  C.en.extra.neu = { photos: "Photos from the practice", photosH: "Take a look around" };
+  C.de.extra.neu = { photos: "Fotos aus der Praxis", photosH: "Ein Blick in die Praxis" };
+})();
