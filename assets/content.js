@@ -423,3 +423,93 @@ window.CONTENT = {
     ui: { menu: "Menü", close: "Schließen", prev: "Zurück", next: "Weiter", top: "Nach oben" }
   }
 };
+
+/* Zusätze für das überarbeitete Layout (Alt-Texte, Vertrauensleiste, Bedienelemente) */
+(function (C) {
+  C.sq.extra = {
+    skip: "Kalo te përmbajtja",
+    trust: ["Licencë pune nga Oda e Fizioterapeutëve të Kosovës", "Ultrasonografi muskuloskeletore", "Osteopat (DO) · MSc Sport", "Kandidat për doktoraturë (PhD)"],
+    trustLink: "Shiko certifikatat",
+    readMore: "Lexo më shumë",
+    alt: { hero: "Burim Peli në ordinancë", band: "Ekzaminim me ultrasonografi në ordinancë", profile: "Burim Peli gjatë një ekzaminimi me ultrasonografi", visit: "Vlerësim klinik me ultrasonografi gjatë vizitës", illus: "Ilustrim anatomik" },
+    bandText: "Ultrasonografia përdoret si mjet ndihmës, kur indikohet, dhe interpretohet gjithmonë së bashku me anamnezën dhe ekzaminimin fizik."
+  };
+  C.en.extra = {
+    skip: "Skip to content",
+    trust: ["Work licence from the Kosovo Chamber of Physiotherapists", "Musculoskeletal ultrasound", "Osteopath (DO) · MSc Sport", "PhD candidate"],
+    trustLink: "View certificates",
+    readMore: "Read more",
+    alt: { hero: "Burim Peli at the practice", band: "Ultrasound examination at the practice", profile: "Burim Peli during an ultrasound examination", visit: "Clinical assessment with ultrasound during a visit", illus: "Anatomical illustration" },
+    bandText: "Ultrasound is used as an aid when indicated, and is always interpreted together with the patient history and physical examination."
+  };
+  C.de.extra = {
+    skip: "Zum Inhalt",
+    trust: ["Arbeitslizenz der Physiotherapeutenkammer Kosovo", "Muskuloskelettaler Ultraschall", "Osteopath (DO) · MSc Sport", "Doktorand (PhD)"],
+    trustLink: "Zertifikate ansehen",
+    readMore: "Mehr lesen",
+    alt: { hero: "Burim Peli in der Praxis", band: "Ultraschalluntersuchung in der Praxis", profile: "Burim Peli bei einer Ultraschalluntersuchung", visit: "Klinische Untersuchung mit Ultraschall beim Besuch", illus: "Anatomische Illustration" },
+    bandText: "Ultraschall wird als Hilfsmittel eingesetzt, wenn er angezeigt ist, und immer zusammen mit Anamnese und körperlicher Untersuchung bewertet."
+  };
+})(window.CONTENT);
+
+/* Einfacher Einstieg für Patienten: Was / Wie / Buchen */
+(function (C) {
+  C.sq.extra.path = { h: "Si mund t'ju ndihmoj", steps: [
+    ["Çfarë trajtoj", "Dhimbje dhe kufizime të lëvizjes në qafë, shpinë, shpatull, bërryl, gju dhe këmbë, si dhe rehabilitim pas operacionit, dëmtimeve dhe në sport.", "conditions"],
+    ["Si funksionon", "Fillojmë me një bisedë dhe një ekzaminim të kujdesshëm. Pastaj hartojmë së bashku një plan të qartë dhe e ndjekim progresin tuaj.", "visit"],
+    ["Si rezervoni", "Telefononi ose shkruani në WhatsApp ose Viber. Vizitat bëhen vetëm me termin paraprak.", "contact"] ] };
+  C.en.extra.path = { h: "How I can help", steps: [
+    ["What I treat", "Pain and restricted movement of the neck, back, shoulder, elbow, knee and foot, as well as rehabilitation after surgery, injuries and in sport.", "conditions"],
+    ["How it works", "We start with a conversation and a careful examination. Then we agree on a clear plan together and follow your progress.", "visit"],
+    ["How to book", "Call or send a message on WhatsApp or Viber. Visits are by appointment only.", "contact"] ] };
+  C.de.extra.path = { h: "Wie ich Ihnen helfe", steps: [
+    ["Was ich behandle", "Schmerzen und Bewegungseinschränkungen an Nacken, Rücken, Schulter, Ellenbogen, Knie und Fuß sowie Reha nach Operationen, Verletzungen und im Sport.", "conditions"],
+    ["So läuft es ab", "Wir beginnen mit einem Gespräch und einer gründlichen Untersuchung. Dann legen wir gemeinsam einen klaren Plan fest und verfolgen Ihren Fortschritt.", "visit"],
+    ["So vereinbaren Sie einen Termin", "Rufen Sie an oder schreiben Sie per WhatsApp oder Viber. Termine nur nach Vereinbarung.", "contact"] ] };
+})(window.CONTENT);
+
+/* Runde 3 (nach Persona-Test): Alltagsbegriffe, "Wo tut es weh?", WhatsApp-Text, Häufige Fragen */
+(function (C) {
+  var P = C.sq.extra, E = C.en.extra, D = C.de.extra;
+  P.where = { h: "Ku ju dhemb?", regions: ["Koka dhe qafa", "Shpina", "Shpatulla, bërryli, dora", "Kërdhokulla, gjuri, këmba", "Pas operacionit ose dëmtimit", "Sport", "Dhimbje që zgjat"] };
+  E.where = { h: "Where does it hurt?", regions: ["Head and neck", "Back", "Shoulder, elbow, hand", "Hip, knee, foot", "After surgery or injury", "Sport", "Long-lasting pain"] };
+  D.where = { h: "Wo tut es weh?", regions: ["Kopf und Nacken", "Rücken", "Schulter, Ellenbogen, Hand", "Hüfte, Knie, Fuß", "Nach OP oder Verletzung", "Sport", "Anhaltende Schmerzen"] };
+  /* Alltagsbegriffe zu Fachbegriffen: Schlüssel "Gruppe-Eintrag" */
+  P.plain = { "0-0": "dhimbje koke që vjen nga qafa", "0-1": "marramendje me dhimbje qafe", "0-2": "dhimbje qafe", "0-4": "dhimbje e nofullës",
+    "1-1": "dhimbje mesi", "1-2": "dhimbje që zbret në këmbë, si ishiasi", "1-3": "dhimbje në legen dhe në fund të mesit",
+    "2-0": "dhimbje shpatulle kur ngrini krahun", "2-1": "shpatull e ngrirë", "2-2": "bërryli i tenistit", "2-3": "bërryli i golfistit",
+    "3-2": "dhimbje rreth kupës së gjurit", "3-3": "dhimbje nën kupën e gjurit", "3-6": "dhimbje thembre",
+    "4-0": "pas protezës së gjurit", "4-1": "pas protezës së kërdhokullës", "4-2": "pas operacionit të ligamentit të kryqëzuar", "6-0": "dhimbje mesi që zgjat" };
+  E.plain = { "0-0": "headache that comes from the neck", "0-4": "jaw pain", "1-2": "sciatica-like pain", "1-3": "pain low in the back and pelvis",
+    "2-1": "frozen shoulder", "2-2": "tennis elbow", "2-3": "golfer's elbow", "3-2": "pain around the kneecap", "3-3": "pain below the kneecap",
+    "3-6": "heel pain", "4-2": "cruciate ligament surgery", "6-2": "" };
+  D.plain = { "0-0": "Kopfschmerz, der vom Nacken kommt", "1-2": "ähnlich wie Ischias", "1-3": "Schmerz im unteren Rücken und Becken",
+    "3-2": "Schmerz rund um die Kniescheibe", "3-3": "Schmerz unterhalb der Kniescheibe" };
+  P.waText = "Përshëndetje, dëshiroj të caktoj një termin në CHIRO-MED.";
+  E.waText = "Hello, I would like to book an appointment at CHIRO-MED.";
+  D.waText = "Hallo, ich möchte gerne einen Termin bei CHIRO-MED vereinbaren.";
+  P.faq = { h: "Pyetje të shpeshta", items: [
+    ["Si caktoj një termin?", "Telefononi ose shkruani në WhatsApp ose Viber në +383 45 394 456. Konsultimet dhe ekzaminimet bëhen vetëm me termin paraprak."],
+    ["Kur mund të vij?", "Termini caktohet së bashku me ju. Kur kontaktoni ordinancën, merrni edhe informacionet praktike për vizitën."],
+    ["Çfarë duhet të sjell?", "Raportet mjekësore, rezultatet e ekzaminimeve imazherike dhe laboratorike dhe listën e barnave që përdorni. Vishni rroba që lejojnë ekzaminimin dhe lëvizjen."],
+    ["A fillon trajtimi që në vizitën e parë?", "Jo domosdoshmërisht. Fillimisht bëhet vlerësimi. Siguria klinike, pëlqimi i informuar dhe nevoja për referim kanë përparësi."],
+    ["A përdorni ultrasonografi?", "Po, si mjet ndihmës kur indikohet. Gjetjet interpretohen së bashku me anamnezën dhe ekzaminimin fizik dhe nuk e zëvendësojnë vlerësimin klinik."],
+    ["Po nëse problemi im kërkon mjek?", "Kur dyshohet për patologji serioze ose nevojitet vlerësim jashtë kompetencës profesionale, ju referojmë për ekzaminim të mëtejshëm mjekësor."],
+    ["Ku ndodheni?", "Rruga Zekë Berdynaj, fshati Novosellë, Pejë. Lokacioni në Prishtinë (Pejton): adresa dhe orari do të konfirmohen."] ] };
+  E.faq = { h: "Frequently asked questions", items: [
+    ["How do I book an appointment?", "Call or message on WhatsApp or Viber at +383 45 394 456. Consultations and examinations are by appointment only."],
+    ["When can I come?", "The appointment is arranged together with you. When you contact the practice you also receive the practical information about your visit."],
+    ["What should I bring?", "Medical reports, imaging and laboratory results and a list of the medication you take. Wear clothing that allows examination and movement."],
+    ["Does treatment start at the first visit?", "Not necessarily. The assessment comes first. Clinical safety, informed consent and the need for referral take priority."],
+    ["Do you use ultrasound?", "Yes, as an aid when indicated. Findings are interpreted together with your history and physical examination and do not replace the clinical assessment."],
+    ["What if my problem needs a doctor?", "If serious pathology is suspected or an assessment outside the professional scope is needed, you are referred for further medical examination."],
+    ["Where are you?", "Rruga Zekë Berdynaj, Novosellë village, Peja. Prishtina location (Pejton): address and hours will be confirmed."] ] };
+  D.faq = { h: "Häufige Fragen", items: [
+    ["Wie bekomme ich einen Termin?", "Rufen Sie an oder schreiben Sie per WhatsApp oder Viber an +383 45 394 456. Beratungen und Untersuchungen nur nach Terminvereinbarung."],
+    ["Wann kann ich kommen?", "Den Termin vereinbaren wir gemeinsam mit Ihnen. Bei der Kontaktaufnahme erhalten Sie auch die praktischen Informationen zum Besuch."],
+    ["Was soll ich mitbringen?", "Ärztliche Berichte, Bildgebungs- und Laborbefunde sowie eine Liste Ihrer Medikamente. Tragen Sie Kleidung, die Untersuchung und Bewegung erlaubt."],
+    ["Beginnt die Behandlung schon beim ersten Besuch?", "Nicht unbedingt. Zuerst wird untersucht. Klinische Sicherheit, informierte Einwilligung und eine eventuelle Überweisung haben Vorrang."],
+    ["Nutzen Sie Ultraschall?", "Ja, als Hilfsmittel, wenn es angezeigt ist. Die Befunde werden zusammen mit Anamnese und körperlicher Untersuchung bewertet und ersetzen die klinische Untersuchung nicht."],
+    ["Was, wenn mein Problem einen Arzt braucht?", "Bei Verdacht auf eine ernsthafte Erkrankung oder wenn eine Abklärung außerhalb der Fachkompetenz nötig ist, werden Sie zur weiteren ärztlichen Untersuchung überwiesen."],
+    ["Wo finde ich Sie?", "Rruga Zekë Berdynaj, Dorf Novosellë, Peja. Standort Prishtina (Pejton): Adresse und Zeiten werden noch bestätigt."] ] };
+})(window.CONTENT);
