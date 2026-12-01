@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHIRO-MED · Ordinanca Fizioterapeutike · Burim Peli</title>
+<meta name="description" content="Fizioterapi, osteopati dhe rehabilitim funksional. Burim Peli, BSc Pht · MSc Pht · MSc Sport · DO · PhD Candidate. Pejë dhe Prishtinë.">
+<meta name="theme-color" content="#153b51">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="favicon-180.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Kalo te përmbajtja</a>
+
+<header class="topbar" id="top">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top"><img src="assets/logo/chiro-med_horizontal.svg" alt="CHIRO-MED · Ordinanca Fizioterapeutike" width="760" height="200"></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="sq">SQ</button>
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="de">DE</button>
+    </div>
+  </div>
+  <nav class="jumpnav" aria-label="Sections">
+    <div class="wrap jumpnav-in" id="jumpnav"></div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="kicker" data-t="hero.kicker"></p>
+        <h1><span class="h1-brand">CHIRO<span class="h1-accent">-MED</span></span><span class="h1-sub">Ordinanca Fizioterapeutike</span></h1>
+        <div class="hero-person">
+          <p class="person-name" data-t="hero.name"></p>
+          <p class="person-creds" data-t="hero.creds"></p>
+          <p class="person-role" data-t="hero.role"></p>
+        </div>
+        <p class="lead" data-t="hero.lead"></p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact" data-t="hero.cta"></a>
+          <a class="btn btn-ghost" href="#visit" data-t="hero.cta2"></a>
+        </div>
+        <p class="hero-note" data-t="hero.note"></p>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/img/burim-peli.jpg" alt="Burim Peli" width="1125" height="654">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="profile">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow" data-t="profile.eyebrow"></p>
+        <h2 data-t="profile.title"></h2>
+      </header>
+      <div class="cards-3" id="profile-blocks"></div>
+      <blockquote class="quote" data-t="profile.quote"></blockquote>
+    </div>
+  </section>
+
+  <section class="section alt" id="quals">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow" data-t="quals.eyebrow"></p>
+        <h2 data-t="quals.title"></h2>
+      </header>
+      <div class="quals-grid">
+        <div class="quals-list" id="quals-list"></div>
+        <div class="quals-gallery">
+          <p class="gallery-label"><span data-t="quals.galleryLabel"></span> · <small data-t="quals.galleryHint"></small></p>
+          <div class="gallery" id="gallery"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="assessment">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow" data-t="assessment.eyebrow"></p>
+        <h2 data-t="assessment.title"></h2>
+        <p class="sec-intro" data-t="assessment.intro"></p>
+      </header>
+      <div class="assess-grid">
+        <div class="assess-photos">
+          <img src="assets/img/ekzaminimi-1.jpg" alt="" loading="lazy">
+          <img src="assets/img/ekzaminimi-2.jpg" alt="" loading="lazy">
+        </div>
+        <div class="assess-blocks" id="assess-blocks"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="services">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow" data-t="services.eyebrow"></p>
+        <h2 data-t="services.title"></h2>
+      </header>
+      <div class="services" id="services-list"></div>
+    </div>
+  </section>
+
+  <section class="section" id="conditions">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow" data-t="conditions.eyebrow"></p>
+        <h2 data-t="conditions.title"></h2>
+      </header>
+      <div class="tabs" role="tablist" id="cond-tabs"></div>
+      <div class="cond-panel" id="cond-panel" role="tabpanel"></div>
+      <p class="safety" data-t="conditions.safety"></p>
+    </div>
+  </section>
+
+  <section class="section alt" id="visit">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow" data-t="visit.eyebrow"></p>
+        <h2 data-t="visit.title"></h2>
+        <p class="sec-intro" data-t="visit.intro"></p>
+      </header>
+      <div class="visit-grid">
+        <ol class="steps" id="visit-steps"></ol>
+        <figure class="visit-photo"><img src="assets/img/vizita.jpg" alt="" loading="lazy"></figure>
+      </div>
+      <p class="note-box" data-t="visit.note"></p>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow" data-t="contact.eyebrow"></p>
+        <h2 data-t="contact.title"></h2>
+        <p class="sec-intro" data-t="contact.intro"></p>
+      </header>
+      <div class="loc-grid">
+        <article class="loc">
+          <img class="loc-photo" src="assets/img/objekti-novoselle.jpg" data-alt="contact.peja.photoAlt" alt="" loading="lazy">
+          <div class="loc-body">
+            <h3 data-t="contact.peja.h"></h3>
+            <dl>
+              <dt data-t="contact.peja.addrLabel"></dt><dd data-t="contact.peja.addr"></dd>
+              <dt data-t="contact.peja.phoneLabel"></dt><dd><a href="tel:+38345394456">+383 45 394 456</a></dd>
+            </dl>
+            <div class="contact-btns">
+              <a class="btn btn-primary" href="tel:+38345394456"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span data-t="contact.call"></span></a>
+              <a class="btn btn-wa" href="https://wa.me/38345394456" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7a11.4 11.4 0 0 1-4.6-4.1 5.2 5.2 0 0 1-1.1-2.8 3 3 0 0 1 1-2.2 1 1 0 0 1 .7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6a8.6 8.6 0 0 0 1.6 2 7.9 7.9 0 0 0 2.3 1.4c.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3a2.4 2.4 0 0 1-.1 1.6z"/></svg><span data-t="contact.whatsapp"></span></a>
+              <a class="btn btn-viber" href="viber://chat?number=%2B38345394456"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.4 2C9 2 4.3 2.4 3 6.6c-.6 1.9-.6 4.4-.6 6.4 0 2.2.6 4.7 2.7 5.9v2.6c0 .5.6.7.9.4l2.3-2.5c1.3.1 2.6.1 3.9 0 2.4-.2 7-.8 8-5.2.5-2 .5-4.6.1-6.6C19.6 3 14.6 2 11.4 2zm4.7 13.4c-.4.5-1 .9-1.7.7a12.6 12.6 0 0 1-7-6.7c-.3-.7.1-1.3.6-1.7.4-.3.9-.3 1.2.1l1 1.4c.3.4.2.9-.2 1.2l-.3.2a5.5 5.5 0 0 0 2.9 3.1l.3-.3c.3-.4.8-.5 1.2-.2l1.4 1c.4.3.5.8.2 1.2z"/></svg><span data-t="contact.viber"></span></a>
+            </div>
+          </div>
+        </article>
+        <article class="loc loc-pending">
+          <div class="loc-body">
+            <h3 data-t="contact.pristina.h"></h3>
+            <dl>
+              <dt data-t="contact.pristina.zoneLabel"></dt><dd data-t="contact.pristina.zone"></dd>
+            </dl>
+            <p class="pending" data-t="contact.pristina.pending"></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div>
+      <img class="footer-logo" src="assets/logo/chiro-med_horizontal_dunkel.svg" alt="CHIRO-MED · Ordinanca Fizioterapeutike" width="760" height="200">
+      <span>Burim Peli · BSc Pht · MSc Pht · MSc Sport · DO · PhD Candidate</span><br>
+      <span data-t="footer.tag"></span>
+    </div>
+    <div class="footer-contact">
+      <a href="tel:+38345394456">+383 45 394 456</a>
+      <a href="#top" data-t="ui.top"></a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" type="button" data-t-aria="ui.close">×</button>
+  <button class="lb-nav lb-prev" type="button" data-t-aria="ui.prev">‹</button>
+  <img alt="">
+  <button class="lb-nav lb-next" type="button" data-t-aria="ui.next">›</button>
+</div>
+
+<script src="assets/content.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
