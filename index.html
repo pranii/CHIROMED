@@ -70,10 +70,15 @@
         <h2 data-t="quals.title"></h2>
       </header>
       <div class="quals-grid">
-        <div class="quals-list" id="quals-list"></div>
-        <div class="quals-gallery">
-          <p class="gallery-label"><span data-t="quals.galleryLabel"></span> · <small data-t="quals.galleryHint"></small></p>
-          <div class="gallery" id="gallery"></div>
+        <div class="qcards" id="qcards"></div>
+        <div class="carousel" id="carousel" aria-roledescription="carousel">
+          <div class="car-track" id="car-track"></div>
+          <div class="car-bar">
+            <button class="car-btn car-prev" type="button" data-t-aria="ui.prev">‹</button>
+            <div class="car-cap"><strong id="car-title"></strong><small><span id="car-count"></span> · <span data-t="quals.galleryHint"></span></small></div>
+            <button class="car-btn car-next" type="button" data-t-aria="ui.next">›</button>
+          </div>
+          <div class="car-dots" id="car-dots"></div>
         </div>
       </div>
     </div>

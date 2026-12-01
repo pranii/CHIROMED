@@ -69,13 +69,17 @@
       c.appendChild(el("h3", null, b.h)); c.appendChild(el("p", null, b.p)); pb.appendChild(c);
     });
 
-    // Qualifikationen
-    var ql = document.getElementById("quals-list"); ql.innerHTML = "";
-    T.quals.groups.forEach(function (g) {
-      var d = el("div", "qgroup"); d.appendChild(el("h3", null, g.h));
-      var ul = el("ul"); g.items.forEach(function (it) { ul.appendChild(el("li", null, it)); });
-      d.appendChild(ul); ql.appendChild(d);
+    // Qualifikationen: eine Karte pro Zertifikat
+    var qc = document.getElementById("qcards"); qc.innerHTML = "";
+    T.quals.certs.forEach(function (c, i) {
+      var b = el("button", "qcard"); b.type = "button"; b.dataset.i = i;
+      b.appendChild(el("span", "qcard-num", (i < 9 ? "0" : "") + (i + 1)));
+      var d = el("span", "qcard-txt"); d.appendChild(el("strong", null, c[0])); d.appendChild(el("small", null, c[1]));
+      b.appendChild(d);
+      b.addEventListener("click", function () { goSlide(i, true); });
+      qc.appendChild(b);
     });
+    updateCarousel();
 
     // Untersuchung
     var ab = document.getElementById("assess-blocks"); ab.innerHTML = "";
@@ -137,15 +141,39 @@
     p.appendChild(fig); p.appendChild(list);
   }
 
+  var slide = 0, track, dots;
   function buildGallery() {
-    var g = document.getElementById("gallery");
+    track = document.getElementById("car-track"); dots = document.getElementById("car-dots");
     CERTS.forEach(function (n, i) {
-      var b = el("button", "thumb"); b.type = "button";
-      var im = el("img"); im.src = "assets/cert/t-" + n + ".jpg"; im.alt = ""; im.loading = "lazy";
-      b.appendChild(im);
-      b.addEventListener("click", function () { openLb(i); });
-      g.appendChild(b);
+      var s = el("button", "car-slide"); s.type = "button";
+      var im = el("img"); im.src = "assets/cert/" + n + ".jpg"; im.alt = ""; im.loading = i ? "lazy" : "eager";
+      s.appendChild(im); s.addEventListener("click", function () { openLb(i); });
+      track.appendChild(s);
+      var d = el("button", "car-dot"); d.type = "button"; d.setAttribute("aria-label", String(i + 1));
+      d.addEventListener("click", function () { goSlide(i); }); dots.appendChild(d);
     });
+    document.querySelector(".car-prev").addEventListener("click", function () { goSlide(slide - 1); });
+    document.querySelector(".car-next").addEventListener("click", function () { goSlide(slide + 1); });
+    var t; track.addEventListener("scroll", function () {
+      clearTimeout(t); t = setTimeout(function () {
+        var i = Math.round(track.scrollLeft / track.clientWidth);
+        if (i !== slide) { slide = i; updateCarousel(); }
+      }, 80);
+    }, { passive: true });
+  }
+  function goSlide(i, reveal) {
+    slide = (i + CERTS.length) % CERTS.length;
+    track.scrollTo({ left: slide * track.clientWidth, behavior: "smooth" });
+    updateCarousel();
+    if (reveal && window.innerWidth < 960) document.getElementById("carousel").scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+  function updateCarousel() {
+    if (!track) return;
+    var T = C[lang];
+    document.getElementById("car-title").textContent = T.quals.certs[slide][0];
+    document.getElementById("car-count").textContent = (slide + 1) + " / " + CERTS.length;
+    dots.querySelectorAll(".car-dot").forEach(function (d, k) { d.classList.toggle("on", k === slide); });
+    document.querySelectorAll(".qcard").forEach(function (c, k) { c.classList.toggle("on", k === slide); });
   }
 
   var lb = document.getElementById("lightbox"), lbImg = lb.querySelector("img");
@@ -185,6 +213,7 @@
 
   lang = pickLang();
   buildGallery();
+  window.addEventListener("resize", function () { track.scrollLeft = slide * track.clientWidth; });
   render();
   markActive();
 })();

@@ -27,24 +27,7 @@ window.CONTENT = {
     quals: {
       eyebrow: "Kualifikimet",
       title: "Licenca, formimi dhe trajnimet",
-      groups: [
-        { h: "Licenca dhe formimi", items: [
-          "Licencë e punës – Oda e Fizioterapeutëve të Kosovës (OFTK), Baçelor i Fizioterapisë",
-          "Diplomë në Fizioterapi – Fakulteti i Mjekësisë, Prishtinë"
-        ]},
-        { h: "Trajnime dhe zhvillim profesional", items: [
-          "Instituti Igalo (Universiteti i Malit të Zi) & Shoqata Shqiptare e Fizioterapistëve: Testimi manual muskular dhe goniometria e artikulacioneve; Rehabilitimi mjekësor në qendrën Igalo; Testimi dhe rehabilitimi i patologjive sportive",
-          "Saudi German Hospital Sana'a: Simpozium i Reumatologjisë – terapia biologjike për sëmundjet reumatike",
-          "Saudi German Hospital Sana'a: Quality Concepts and Tools (22 orë, Total Quality Management)",
-          "University of California, Irvine School of Medicine (CME): Clinical Guide to Managing Advanced Gouty Arthritis",
-          "Saudi German Hospitals Group: Advanced Trauma Life Management Course",
-          "Saudi German Hospitals Group: Infection Control Program; Healthcare Associated Pneumonia; MRSA",
-          "Saudi German Hospitals Group: 7 Safety Modules Training"
-        ]},
-        { h: "Mirënjohje", items: [
-          "Saudi German Hospitals Group Sana'a, Departamenti i Fizioterapisë: Certifikatë mirënjohjeje për kontribut dhe performancë të jashtëzakonshme"
-        ]}
-      ],
+      certs: [["Licenca e punës", "Oda e Fizioterapeutëve të Kosovës · Baçelor i Fizioterapisë"], ["Testimi manual muskular & rehabilitimi sportiv", "Instituti Igalo · Shoqata Shqiptare e Fizioterapistëve"], ["Simpozium i Reumatologjisë", "Saudi German Hospital Sana'a"], ["Quality Concepts and Tools", "Saudi German Hospital Sana'a · 22 orë"], ["Menaxhimi klinik i artritit gutoz (CME)", "University of California, Irvine"], ["Certifikatë mirënjohjeje", "Departamenti i Fizioterapisë · SGH Sana'a"], ["Advanced Trauma Life Management", "Saudi German Hospitals Group"], ["Kontrolli i infeksioneve", "Saudi German Hospitals Group"], ["Pneumonia e lidhur me kujdesin shëndetësor", "Saudi German Hospitals Group"], ["MRSA", "Saudi German Hospitals Group"], ["7 module sigurie", "Saudi German Hospitals Group"]],
       galleryLabel: "Certifikatat",
       galleryHint: "Klikoni për ta zmadhuar"
     },
@@ -185,24 +168,7 @@ window.CONTENT = {
     quals: {
       eyebrow: "Qualifications",
       title: "Licence, education and training",
-      groups: [
-        { h: "Licence and education", items: [
-          "Work licence – Kosovo Chamber of Physiotherapists (OFTK), Bachelor of Physiotherapy",
-          "Degree in Physiotherapy – Faculty of Medicine, Prishtina"
-        ]},
-        { h: "Training and professional development", items: [
-          "Igalo Institute (University of Montenegro) & Albanian Association of Physiotherapists: Manual muscle testing and joint goniometry; Medical rehabilitation at the Igalo centre; Testing and rehabilitation of sports pathologies",
-          "Saudi German Hospital Sana'a: Rheumatology symposium – biological therapy for rheumatic diseases",
-          "Saudi German Hospital Sana'a: Quality Concepts and Tools (22 hours, Total Quality Management)",
-          "University of California, Irvine School of Medicine (CME): Clinical Guide to Managing Advanced Gouty Arthritis",
-          "Saudi German Hospitals Group: Advanced Trauma Life Management Course",
-          "Saudi German Hospitals Group: Infection Control Program; Healthcare Associated Pneumonia; MRSA",
-          "Saudi German Hospitals Group: 7 Safety Modules Training"
-        ]},
-        { h: "Recognition", items: [
-          "Saudi German Hospitals Group Sana'a, Physiotherapy Department: Appreciation certificate for valuable contribution and extraordinary performance"
-        ]}
-      ],
+      certs: [["Work licence", "Kosovo Chamber of Physiotherapists · Bachelor of Physiotherapy"], ["Manual muscle testing & sports rehabilitation", "Igalo Institute · Albanian Association of Physiotherapists"], ["Rheumatology symposium", "Saudi German Hospital Sana'a"], ["Quality Concepts and Tools", "Saudi German Hospital Sana'a · 22 hours"], ["Clinical management of gouty arthritis (CME)", "University of California, Irvine"], ["Appreciation certificate", "Physiotherapy Department · SGH Sana'a"], ["Advanced Trauma Life Management", "Saudi German Hospitals Group"], ["Infection control", "Saudi German Hospitals Group"], ["Healthcare-associated pneumonia", "Saudi German Hospitals Group"], ["MRSA", "Saudi German Hospitals Group"], ["7 safety modules", "Saudi German Hospitals Group"]],
       galleryLabel: "Certificates",
       galleryHint: "Click to enlarge"
     },
@@ -343,24 +309,7 @@ window.CONTENT = {
     quals: {
       eyebrow: "Qualifikationen",
       title: "Lizenz, Ausbildung und Fortbildungen",
-      groups: [
-        { h: "Lizenz und Ausbildung", items: [
-          "Arbeitslizenz – Physiotherapeutenkammer des Kosovo (OFTK), Bachelor of Physiotherapy",
-          "Studium der Physiotherapie – Medizinische Fakultät, Prishtina"
-        ]},
-        { h: "Fortbildungen", items: [
-          "Institut Igalo (Universität Montenegro) & Albanische Physiotherapeuten-Vereinigung: Manueller Muskeltest und Goniometrie der Gelenke; Medizinische Rehabilitation im Zentrum Igalo; Testung und Rehabilitation von Sportverletzungen",
-          "Saudi German Hospital Sana'a: Rheumatologie-Symposium – biologische Therapie rheumatischer Erkrankungen",
-          "Saudi German Hospital Sana'a: Quality Concepts and Tools (22 Stunden, Total Quality Management)",
-          "University of California, Irvine School of Medicine (CME): Clinical Guide to Managing Advanced Gouty Arthritis",
-          "Saudi German Hospitals Group: Advanced Trauma Life Management Course",
-          "Saudi German Hospitals Group: Infection Control Program; Healthcare Associated Pneumonia; MRSA",
-          "Saudi German Hospitals Group: 7 Safety Modules Training"
-        ]},
-        { h: "Auszeichnung", items: [
-          "Saudi German Hospitals Group Sana'a, Physiotherapie-Abteilung: Anerkennungsurkunde für wertvollen Beitrag und herausragende Leistung"
-        ]}
-      ],
+      certs: [["Arbeitslizenz", "Physiotherapeutenkammer Kosovo · Bachelor of Physiotherapy"], ["Manueller Muskeltest & Sportrehabilitation", "Institut Igalo · Albanische Physiotherapeuten-Vereinigung"], ["Rheumatologie-Symposium", "Saudi German Hospital Sana'a"], ["Quality Concepts and Tools", "Saudi German Hospital Sana'a · 22 Stunden"], ["Klinisches Management der Gichtarthritis (CME)", "University of California, Irvine"], ["Anerkennungsurkunde", "Physiotherapie-Abteilung · SGH Sana'a"], ["Advanced Trauma Life Management", "Saudi German Hospitals Group"], ["Infektionskontrolle", "Saudi German Hospitals Group"], ["Krankenhaus-assoziierte Pneumonie", "Saudi German Hospitals Group"], ["MRSA", "Saudi German Hospitals Group"], ["7 Sicherheitsmodule", "Saudi German Hospitals Group"]],
       galleryLabel: "Zertifikate",
       galleryHint: "Zum Vergrößern klicken"
     },
